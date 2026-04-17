@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Memory Spike Detection System | GRU & Transformer</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="logo-icon">◆</span>
+                <span class="logo-text">MEMORY SPIKE DETECTION</span>
+            </div>
+            <div class="nav-links">
+                <a href="#home" class="nav-link active">Home</a>
+                <a href="#how-it-works" class="nav-link">How It Works</a>
+                <a href="#detection" class="nav-link">Live Detection</a>
+                <a href="#about" class="nav-link">Research</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-background"></div>
+        <div class="hero-content">
+            <div class="hero-badge">AI-POWERED ANOMALY DETECTION</div>
+            <h1 class="hero-title">
+                <span class="title-line">INTELLIGENT</span>
+                <span class="title-line gradient-text">MEMORY SPIKE</span>
+                <span class="title-line">DETECTION SYSTEM</span>
+            </h1>
+            <p class="hero-subtitle">Combining GRU & Transformer architectures for real-time memory anomaly detection in dynamic computing environments</p>
+            <div class="hero-stats">
+                <div class="stat-item">
+                    <div class="stat-value">98.5%</div>
+                    <div class="stat-label">Detection Accuracy</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-value">&lt;100ms</div>
+                    <div class="stat-label">Response Time</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-value">40%</div>
+                    <div class="stat-label">False Positive Reduction</div>
+                </div>
+            </div>
+            <div class="hero-cta">
+                <a href="#detection" class="btn btn-primary">Try Detection Now</a>
+                <a href="#how-it-works" class="btn btn-secondary">Learn More</a>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="scroll-arrow"></div>
+        </div>
+    </section>
+
+    <!-- How It Works Section -->
+    <section id="how-it-works" class="how-it-works">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">HOW IT WORKS</h2>
+                <p class="section-description">A hybrid deep learning approach combining the strengths of two powerful neural architectures</p>
+            </div>
+
+            <!-- Architecture Overview -->
+            <div class="architecture-overview">
+                <div class="arch-card">
+                    <div class="arch-icon">⚡</div>
+                    <h3>Data Collection & Preprocessing</h3>
+                    <p>Memory usage logs are collected from system monitoring tools, normalized using Min-Max scaling, and processed with moving average smoothing to reduce noise. A sliding window approach creates sequences of 20 time steps for temporal analysis.</p>
+                </div>
+                <div class="arch-card">
+                    <div class="arch-icon">🧠</div>
+                    <h3>Hybrid Model Architecture</h3>
+                    <p>The system employs both GRU (64 hidden units) for capturing short-term sequential patterns and Transformer encoders (2 layers, 4 attention heads) for modeling long-range dependencies and global attention across the entire memory timeline.</p>
+                </div>
+                <div class="arch-card">
+                    <div class="arch-icon">🎯</div>
+                    <h3>Anomaly Detection & Alerting</h3>
+                    <p>Dynamic threshold-based detection calculates prediction errors (|actual - predicted|) and flags anomalies when errors exceed μ + 2.5σ. The system categorizes spikes as Critical (95-99%), Medium (85-94%), or Moderate (75-84%).</p>
+                </div>
+            </div>
+
+            <!-- Model Comparison -->
+            <div class="model-comparison">
+                <h3 class="comparison-title">DUAL MODEL APPROACH</h3>
+                <div class="models-grid">
+                    <div class="model-card gru-model">
+                        <div class="model-header">
+                            <h4>GRU Model</h4>
+                            <span class="model-badge">Short-Term Expert</span>
+                        </div>
+                        <div class="model-features">
+                            <div class="feature">
+                                <span class="feature-icon">→</span>
+                                <span>64 hidden units for efficient computation</span>
+                            </div>
+                            <div class="feature">
+                                <span class="feature-icon">→</span>
+                                <span>Captures sequential temporal dependencies</span>
+                            </div>
+                            <div class="feature">
+                                <span class="feature-icon">→</span>
+                                <span>Lower computational overhead</span>
+                            </div>
+                            <div class="feature">
+                                <span class="feature-icon">→</span>
+                                <span>Excellent for normal behavior prediction</span>
+                            </div>
+                        </div>
+                        <div class="model-metric">
+                            <div class="metric-label">RMSE</div>
+                            <div class="metric-value">2.3%</div>
+                        </div>
+                    </div>
+
+                    <div class="model-card transformer-model">
+                        <div class="model-header">
+                            <h4>Transformer Model</h4>
+                            <span class="model-badge">Long-Range Expert</span>
+                        </div>
+                        <div class="model-features">
+                            <div class="feature">
+                                <span class="feature-icon">→</span>
+                                <span>Self-attention mechanism (4 heads)</span>
+                            </div>
+                            <div class="feature">
+                                <span class="feature-icon">→</span>
+                                <span>Models global attention patterns</span>
+                            </div>
+                            <div class="feature">
+                                <span class="feature-icon">→</span>
+                                <span>Detects sudden spikes effectively</span>
+                            </div>
+                            <div class="feature">
+                                <span class="feature-icon">→</span>
+                                <span>Captures complex usage patterns</span>
+                            </div>
+                        </div>
+                        <div class="model-metric">
+                            <div class="metric-label">RMSE</div>
+                            <div class="metric-value">1.8%</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Process Flow -->
+            <div class="process-flow">
+                <h3 class="flow-title">DETECTION PIPELINE</h3>
+                <div class="flow-steps">
+                    <div class="flow-step">
+                        <div class="step-number">01</div>
+                        <div class="step-content">
+                            <h4>Data Ingestion</h4>
+                            <p>Upload CSV with timestamp and memory usage columns</p>
+                        </div>
+                    </div>
+                    <div class="flow-connector"></div>
+                    <div class="flow-step">
+                        <div class="step-number">02</div>
+                        <div class="step-content">
+                            <h4>Preprocessing</h4>
+                            <p>Normalize, smooth, and create sliding windows</p>
+                        </div>
+                    </div>
+                    <div class="flow-connector"></div>
+                    <div class="flow-step">
+                        <div class="step-number">03</div>
+                        <div class="step-content">
+                            <h4>Model Inference</h4>
+                            <p>Run parallel GRU & Transformer predictions</p>
+                        </div>
+                    </div>
+                    <div class="flow-connector"></div>
+                    <div class="flow-step">
+                        <div class="step-number">04</div>
+                        <div class="step-content">
+                            <h4>Anomaly Detection</h4>
+                            <p>Apply dynamic thresholding and classify spikes</p>
+                        </div>
+                    </div>
+                    <div class="flow-connector"></div>
+                    <div class="flow-step">
+                        <div class="step-number">05</div>
+                        <div class="step-content">
+                            <h4>Visualization</h4>
+                            <p>Display results with interactive charts</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Key Features -->
+            <div class="key-features">
+                <h3 class="features-title">SYSTEM ADVANTAGES</h3>
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <div class="feature-num">01</div>
+                        <h4>Accurate Detection</h4>
+                        <p>Identifies both normal patterns and abnormal memory spikes with 98.5% accuracy</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-num">02</div>
+                        <h4>Reduced False Positives</h4>
+                        <p>Model fusion and dynamic thresholding minimize false alarms by 40%</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-num">03</div>
+                        <h4>Scalable Architecture</h4>
+                        <p>Suitable for IoT devices, cloud platforms, and enterprise servers</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-num">04</div>
+                        <h4>Real-Time Monitoring</h4>
+                        <p>Sub-100ms response time enables proactive system management</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Detection Section -->
+    <section id="detection" class="detection-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">LIVE DETECTION SYSTEM</h2>
+                <p class="section-description">Upload your memory usage data and detect anomalies in real-time</p>
+            </div>
+
+            <div class="detection-interface">
+                <!-- Upload Area -->
+                <div class="upload-area" id="uploadArea">
+                    <div class="upload-content">
+                        <div class="upload-icon">📊</div>
+                        <h3>Upload Memory Usage Data</h3>
+                        <p>Drop your CSV file here or click to browse</p>
+                        <p class="upload-hint">Expected format: timestamp, memory_usage (%)</p>
+                        <input type="file" id="csvFileInput" accept=".csv" style="display: none;">
+                        <button class="btn btn-upload" onclick="document.getElementById('csvFileInput').click()">
+                            Select CSV File
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Results Area -->
+                <div class="results-area" id="resultsArea" style="display: none;">
+                    <div class="results-header">
+                        <h3>Detection Results</h3>
+                        <button class="btn btn-secondary btn-small" onclick="resetDetection()">Upload New File</button>
+                    </div>
+
+                    <!-- Summary Stats -->
+                    <div class="summary-stats">
+                        <div class="summary-card">
+                            <div class="summary-label">Total Data Points</div>
+                            <div class="summary-value" id="totalPoints">-</div>
+                        </div>
+                        <div class="summary-card">
+                            <div class="summary-label">Anomalies Detected</div>
+                            <div class="summary-value anomaly" id="anomalyCount">-</div>
+                        </div>
+                        <div class="summary-card">
+                            <div class="summary-label">Average Memory</div>
+                            <div class="summary-value" id="avgMemory">-</div>
+                        </div>
+                        <div class="summary-card">
+                            <div class="summary-label">Peak Memory</div>
+                            <div class="summary-value" id="peakMemory">-</div>
+                        </div>
+                    </div>
+
+                    <!-- Visualization -->
+                    <div class="chart-container">
+                        <canvas id="memoryChart"></canvas>
+                    </div>
+
+                    <!-- Anomaly List -->
+                    <div class="anomaly-list">
+                        <h4>Detected Anomalies</h4>
+                        <div id="anomalyTable"></div>
+                    </div>
+
+                    <!-- Model Comparison Chart -->
+                    <div class="chart-container">
+                        <canvas id="comparisonChart"></canvas>
+                    </div>
+
+                    <!-- Download Report Button -->
+                    <div class="download-section">
+                        <button class="btn btn-primary" id="downloadReportBtn" onclick="downloadReport()">
+                            Download Detection Report (PDF)
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">RESEARCH BACKGROUND</h2>
+                <p class="section-description">Academic foundation and experimental validation</p>
+            </div>
+
+            <div class="research-content">
+                <div class="research-paper">
+                    <h3>Published Research</h3>
+                    <p class="paper-title">"Memory Spike Detection System Using Gated Recurrent Unit And Transformer"</p>
+                    <div class="authors">
+                        <p>G Lakshmi Supriya • K Mounika • Pearly Princess</p>
+                        <p>Karunya Institute of Technology and Sciences</p>
+                    </div>
+                    <div class="research-highlights">
+                        <div class="highlight-item">
+                            <strong>Problem:</strong> Traditional threshold-based monitoring systems frequently miss subtle or rapidly changing anomalies in memory usage
+                        </div>
+                        <div class="highlight-item">
+                            <strong>Solution:</strong> Hybrid GRU-Transformer architecture that combines short-term sequential learning with long-range global attention
+                        </div>
+                        <div class="highlight-item">
+                            <strong>Results:</strong> Improved accuracy, fewer false alarms, and faster anomaly identification compared to conventional ML methods
+                        </div>
+                        <div class="highlight-item">
+                            <strong>Applications:</strong> Cloud platforms, IoT devices, enterprise servers, and edge computing environments
+                        </div>
+                    </div>
+                </div>
+
+                <div class="technical-specs">
+                    <h3>Technical Specifications</h3>
+                    <div class="specs-grid">
+                        <div class="spec-item">
+                            <div class="spec-label">Data Processing</div>
+                            <div class="spec-value">Min-Max Normalization + Moving Average Smoothing</div>
+                        </div>
+                        <div class="spec-item">
+                            <div class="spec-label">Sequence Length</div>
+                            <div class="spec-value">20 Time Steps (Sliding Window)</div>
+                        </div>
+                        <div class="spec-item">
+                            <div class="spec-label">GRU Architecture</div>
+                            <div class="spec-value">64 Hidden Units + Dense Layer (32 neurons)</div>
+                        </div>
+                        <div class="spec-item">
+                            <div class="spec-label">Transformer Architecture</div>
+                            <div class="spec-value">2 Encoder Layers × 4 Attention Heads</div>
+                        </div>
+                        <div class="spec-item">
+                            <div class="spec-label">Loss Function</div>
+                            <div class="spec-value">Mean Squared Error (MSE)</div>
+                        </div>
+                        <div class="spec-item">
+                            <div class="spec-label">Optimizer</div>
+                            <div class="spec-value">Adam (Batch Size: 32, Epochs: 50)</div>
+                        </div>
+                        <div class="spec-item">
+                            <div class="spec-label">Threshold Formula</div>
+                            <div class="spec-value">μ<sub>E</sub> + 2.5 × σ<sub>E</sub></div>
+                        </div>
+                        <div class="spec-item">
+                            <div class="spec-label">Dataset Split</div>
+                            <div class="spec-value">70% Train / 15% Validation / 15% Test</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Memory Spike Detection System</h4>
+                    <p>An intelligent deep learning solution for real-time memory anomaly detection in computing systems.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Research Team</h4>
+                    <p>G Lakshmi Supriya<br>K Mounika<br>Pearly Princess</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Institution</h4>
+                    <p>Department of Computer Science and Engineering<br>Karunya Institute of Technology and Sciences</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2024 Memory Spike Detection System. Research Project.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
